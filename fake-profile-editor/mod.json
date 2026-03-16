@@ -1,0 +1,19 @@
+{
+	"geode": "3.0.0-beta.1",
+	"gd": {
+		"win": "2.204",
+		"android": "2.204"
+	},
+	"id": "yourname.fake_profile_editor",
+	"version": "1.0.0",
+	"name": "Fake Profile Editor",
+	"developer": "YourName",
+	"description": "Humorously edit your profile stats locally. Includes a disclaimer!",
+	"settings": {
+		"show-warning": {
+			"name": "Show Warning Label",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
